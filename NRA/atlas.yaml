@@ -1,0 +1,98 @@
+nra_tone_index:
+  name: NarrQuest Tone Index
+  version: 1.1
+  purpose: >
+    Document the diversity of narrative voices and tone families present in NarrQuest,
+    without implying any positional, computational, or navigational structure.
+
+corpus:
+  zenodo_community: https://zenodo.org/communities/narrquest
+  note: >
+    The NarrQuest corpus (books, essays, journals, and sealed diaries) is cataloged via the Zenodo community
+    as provenance signals of tone diversity, not as a coordinate system or analytical dataset.
+
+origin:
+  genesis_ref: https://github.com/narrquest/narrquest-authority/blob/main/NRA/genesis.yaml
+
+tone_families:
+
+  - id: existential-rational-tension
+    description: >
+      Narratives where mathematics, logic, and philosophy collide with freedom, absurdity, and fate.
+    exemplars:
+      - zh: "點麵線到點線面：突破卡繆荒謬與維根斯坦界線的語氣"
+        en: "From Points to Lines to Planes"
+        canonical: zh
+      - zh: "NarrQuest：自由與理性的敘事實驗"
+        en: "Between the Spirit That Makes John Nash Rise and the Logic That Makes Him Roll"
+        canonical: zh
+      - zh: "從機率走到命運邊界"
+        en: "From Probability to the Boundary of Fate"
+        canonical: zh
+
+  - id: everyday-civilization-probing
+    description: >
+      Lived experience used to probe large-scale systems, social structures, and human destiny.
+    exemplars:
+      - zh: "泡咖啡也可能賺進一大桶金的嘗試"
+        en: "Coffee as a Probe into One of Humanity’s Grand Problems"
+        canonical: zh
+      - zh: "成為外送員的拓樸英雄"
+        en: "Becoming a Delivery Worker as a Topological Hero"
+        canonical: zh
+      - zh: "從森林到全球系統"
+        en: "From Five Species in the Forest to Global Systems"
+        canonical: zh
+
+  - id: narrative-model-synthesis
+    description: >
+      Narrative forms that wrap, translate, or challenge mathematical, physical, and computational models.
+    exemplars:
+      - zh: "敘事數值演化與流體力學"
+        en: "Narrative Numerical Evolution in Nonlinear Fluid Dynamics"
+        canonical: zh
+      - zh: "自己雙手建立大學選校 DSS"
+        en: "Building a University-Matching DSS from Scratch"
+        canonical: zh
+      - zh: "從微分方程到敘事模擬"
+        en: "From Differential Equations to Narrative Simulation"
+        canonical: zh
+
+  - id: narrative-sovereignty-and-ai
+    description: >
+      Narratives that explore power, governance, and identity in the age of artificial intelligence.
+    exemplars:
+      - zh: "AI 時代的敘事與主權"
+        en: "Narrative and Sovereignty in the Age of AI"
+        canonical: zh
+      - zh: "語氣正典化與敘事主權"
+        en: "Tone Canonization and Narrative Sovereignty"
+        canonical: zh
+      - zh: "語言作為地緣政治武器"
+        en: "AI Language as a Geopolitical Weapon"
+        canonical: zh
+      - zh: "Gaslight 科學"
+        en: "Gaslight Science"
+        canonical: zh
+
+  - id: living-world-simulation
+    description: >
+      Real social and cultural systems used as narrative laboratories.
+    exemplars:
+      - zh: "Viking Rise 系列"
+        en: "Viking Rise Series"
+        canonical: zh
+
+blueprint_domains:
+  module_A: "AI trust, responsibility, and alignment"
+  module_B: "Science → policy → action gap"
+  module_C: "Education, cognition, and motivation"
+  module_D: "Organization and semantic misalignment"
+  module_E: "Public communication and social stability"
+
+policy:
+  content_protection: >
+    Sealed diaries and private narrative materials are never published.
+    Only non-derivable tone descriptors and exemplars are exposed.
+  non_navigational_rule: >
+    This index does not provide guidance, scoring, or direction—only the existence of multiple narrative possibilities.
